@@ -1,0 +1,56 @@
+:root{
+  --red:#d21f2b; --red-dark:#a8171f; --ink:#14161a; --muted:#6b7280;
+  --line:#e8e6e3; --bg:#fbfaf8; --card:#ffffff;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Cairo","Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;
+  font-size:18px; line-height:1.95;
+}
+a{color:inherit}
+.topbar{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:14px 18px; background:#fff; border-bottom:1px solid var(--line);
+  position:sticky; top:0; z-index:10;
+}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:900}
+.mark{width:18px;height:18px;background:var(--red);border-radius:5px;display:inline-block;transform:rotate(45deg)}
+.brand-text{font-size:19px;letter-spacing:0}
+.topnav a{color:var(--muted); text-decoration:none; font-size:15px}
+.wrap{max-width:760px; margin:0 auto; padding:22px 18px 60px}
+.hero{padding:14px 0 22px; border-bottom:1px solid var(--line); margin-bottom:8px}
+.kicker{color:var(--red); font-weight:800; font-size:14px; letter-spacing:.5px; margin:0 0 8px}
+h1{font-size:clamp(27px,7vw,40px); line-height:1.35; margin:0 0 12px; font-weight:900}
+.hero-sub{color:#3f4550; margin:0; font-size:17px}
+.cards{list-style:none; margin:0; padding:0}
+.card{border-bottom:1px solid var(--line)}
+.card-link{display:block; padding:20px 0; text-decoration:none}
+.card-link:hover .card-title{color:var(--red)}
+.card-num{color:var(--red); font-weight:800; font-size:13px}
+.card-title{font-size:21px; line-height:1.5; margin:4px 0 8px; font-weight:800}
+.card-excerpt{color:#4b515b; margin:0 0 10px; font-size:16px; line-height:1.85}
+.card-meta,.meta{color:var(--muted); font-size:14px; display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.dot{color:#c9ccd2}
+.back{display:inline-block; margin:6px 0 18px; color:var(--muted); text-decoration:none; font-size:15px}
+.back:hover{color:var(--red)}
+article h2{font-size:22px; margin:32px 0 10px; line-height:1.5; font-weight:800}
+article p{margin:0 0 16px}
+.lead{font-size:19px; color:#2c313a}
+article ul{margin:0 0 18px; padding-inline-start:22px}
+article li{margin:0 0 6px}
+.note{color:var(--muted); font-size:15px; border-inline-start:3px solid var(--line); padding-inline-start:12px}
+.sources{margin-top:38px; padding-top:18px; border-top:1px solid var(--line)}
+.sources h2{font-size:17px; color:var(--muted); margin:0 0 10px}
+.sources ul{margin:0; padding-inline-start:20px}
+.sources li{font-size:15px; line-height:1.8; color:#4b515b}
+.sources a{color:var(--red-dark)}
+.site-footer{border-top:1px solid var(--line); background:#fff; padding:22px 18px 34px}
+.site-footer p{max-width:760px; margin:0 auto 6px; color:var(--muted); font-size:14px; line-height:1.8}
+.fine{font-size:13px}
+@media (min-width:720px){
+  body{font-size:19px}
+  .wrap{padding:30px 24px 80px}
+  .card-title{font-size:24px}
+}
